@@ -5,7 +5,7 @@ All notable changes to this project are documented here. Format based on [Keep a
 ## [Unreleased]
 
 ### Added
-- Test suite (stdlib `unittest`) and GitHub Actions CI on Python 3.10-3.13, Windows and macOS.
+- Test suite (stdlib `unittest`) and GitHub Actions CI on Python 3.10-3.13 and Windows.
 
 ## [0.1.0] - 2026-11-21
 

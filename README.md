@@ -95,7 +95,7 @@ Full background: [Playbook 09 · MCP Tool Poisoning](https://github.com/Nexqor/a
 
 ## Tests
 
-Standard-library `unittest`, no dependencies. CI runs them on Python 3.10 to 3.13 (Linux) plus Windows and macOS.
+Standard-library `unittest`, no dependencies. CI runs them on Python 3.10 to 3.13 (Linux) plus Windows.
 
 ```bash
 python -m unittest discover -s tests -v

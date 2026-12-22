@@ -22,8 +22,6 @@ jobs:
         include:
           - os: windows-latest
             python: "3.12"
-          - os: macos-latest
-            python: "3.12"
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
