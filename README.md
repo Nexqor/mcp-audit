@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Nexqor/mcp-audit/actions/workflows/tests.yml"><img src="https://github.com/Nexqor/mcp-audit/actions/workflows/tests.yml/badge.svg" alt="tests"/></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-c41237?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
   <img src="https://img.shields.io/badge/dependencies-0-c41237?style=for-the-badge" alt="deps"/>
   <img src="https://img.shields.io/badge/mode-read--only-000000?style=for-the-badge" alt="read-only"/>
@@ -91,6 +92,14 @@ And [`example_poisoned_tools.json`](example_poisoned_tools.json) shows the class
 6. Re-audit tool descriptions on every server update (rug pulls).
 
 Full background: [Playbook 09 · MCP Tool Poisoning](https://github.com/Nexqor/ai-attack-playbook/blob/main/09-mcp-tool-poisoning.md) · [AI Agent Security Checklist](https://nexqor.github.io/checklist.html)
+
+## Tests
+
+Standard-library `unittest`, no dependencies. CI runs them on Python 3.9 to 3.13 (Linux) plus Windows and macOS.
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## Limitations
 
